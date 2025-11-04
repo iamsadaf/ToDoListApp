@@ -55,6 +55,8 @@ namespace ToDoListMain
                 {
                     Console.WriteLine("Which task would you like to update?");
                     int taskToUpdateId = Convert.ToInt32(Console.ReadLine());
+                    
+                    ToDoItem item = items.FirstOrDefault(i => i.Id == taskToUpdateId);
                     if (items[taskToUpdateId] == null)
                     {
                         Console.WriteLine($"This task doesn't exist. You have only {items.Count} tasks.");
@@ -74,9 +76,8 @@ namespace ToDoListMain
                             {  
                                 Console.WriteLine("The status is incorrect.");
                             }
-
-                            items.UpdateStatus(newStatus);
-
+                            
+                            item.UpdateStatus(newStatus);
                             option = "0";
                         }
 
