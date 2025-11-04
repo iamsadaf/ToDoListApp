@@ -1,0 +1,14 @@
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.AssemblyInfoInputs.cache
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.AssemblyInfo.cs
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.csproj.CoreCompileInputs.cache
+E:\Rider\ToDoListApp\ToDoListMain\bin\Debug\net9.0\ToDoListMain.exe
+E:\Rider\ToDoListApp\ToDoListMain\bin\Debug\net9.0\ToDoListMain.deps.json
+E:\Rider\ToDoListApp\ToDoListMain\bin\Debug\net9.0\ToDoListMain.runtimeconfig.json
+E:\Rider\ToDoListApp\ToDoListMain\bin\Debug\net9.0\ToDoListMain.dll
+E:\Rider\ToDoListApp\ToDoListMain\bin\Debug\net9.0\ToDoListMain.pdb
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.dll
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\refint\ToDoListMain.dll
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.pdb
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ToDoListMain.genruntimeconfig.cache
+E:\Rider\ToDoListApp\ToDoListMain\obj\Debug\net9.0\ref\ToDoListMain.dll
